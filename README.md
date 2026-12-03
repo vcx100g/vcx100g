@@ -5,9 +5,9 @@
 ### 🧙 ONG JIN YANG &nbsp; `Lv.24`
 **Full-Stack Engineer** · Selangor, Malaysia
 
-❤️ `HP` &nbsp;🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 &nbsp;**100%**
-💧 `MP` &nbsp;🟦🟦🟦🟦🟦🟦🟦🟦⬛⬛ &nbsp;**80%** &nbsp;*(coffee)*
-⭐ `XP` &nbsp;🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 &nbsp;**24 years**
+❤️ `HP` &nbsp;🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 &nbsp;**100%**<br>
+💧 `MP` &nbsp;🟦🟦🟦🟦🟦🟦🟦🟦⬛⬛ &nbsp;**80%** &nbsp;*(coffee)*<br>
+⭐ `XP` &nbsp;🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 &nbsp;**24 years**<br>
 
 🎯 *Status: deploys on Friday*
 
