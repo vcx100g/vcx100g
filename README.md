@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.jpg" alt="EV charging hero" width="100%">
+  <img src="hero-ev.jpg" alt="EV charging hero" width="100%">
 </p>
 
 <table>
