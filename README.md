@@ -1,66 +1,46 @@
-<div align="center">
+# Ong Jin Yang
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ong%20Jin%20Yang&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full-Stack%20Engineer&descSize=22&descAlignY=60" alt="header" />
+**Senior full-stack engineer. 24 years building and running production systems.**
+Backend, web, Android, iOS, payments, cloud and operations, end to end. Based in Selangor, Malaysia.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=24+years+building+large-scale+systems;EV+charging+%7C+OCPP+1.6J+%7C+100%2B+chargers;Built+Malaysia+LHDN+e-Invoice+in+4+months;Web+%C2%B7+Mobile+%C2%B7+Cloud+%C2%B7+Payments)](https://github.com/vcx100g)
+[![Email](https://img.shields.io/badge/Email-bvc100x@gmail.com-313131?style=flat&logo=gmail&logoColor=white)](mailto:bvc100x@gmail.com)
+![Open to](https://img.shields.io/badge/Open_to-Team_Lead_·_Head_of_IT_·_Manager_·_Senior_Engineer-313131?style=flat)
 
-![Profile views](https://komarev.com/ghpvc/?username=vcx100g&label=Profile+views&color=0e75b6&style=flat)
-![Location](https://img.shields.io/badge/Selangor-Malaysia-informational?style=flat&logo=googlemaps&logoColor=white)
-![Open to work](https://img.shields.io/badge/Open%20to-Team%20Lead%20%7C%20Head%20of%20IT%20%7C%20Manager%20%7C%20Senior%20roles-brightgreen?style=flat)
+Most of my work is in private and client repositories, so this page describes it instead of showing a commit graph.
 
-</div>
+## In numbers
 
-## About me
+I have delivered **200+ projects worth RM40M+** over 13 years as an independent engineer. That includes **50+ government systems**, a **RM7M cloud storage platform** and a **RM4M AI CCTV platform**. I ran teams of **5 to 12 developers** on the larger ones. Today I run a live EV-charging network of **100+ chargers** as its only engineer, and its monthly revenue grew **70% in 4 months**.
 
-I build and run production systems end to end: backend, web, Android, iOS, payments, cloud and operations.
+## Where I have worked
 
-- Sole engineer of a live **EV-charging platform**: 100+ chargers, OCPP 1.6J, multi-tenant, Azure, mobile apps, payments. Monthly revenue grew 70% in 4 months.
-- Built Malaysia's **LHDN e-Invoice** system alone in 4 months, live for 35 companies.
-- **200+ projects worth RM40M+** over 13 years, including a RM7M cloud storage platform, a RM4M AI CCTV platform and 50+ government systems (client names confidential).
-- Managed teams of 5 to 12 developers on larger projects.
+| Period | Role | What I did |
+|---|---|---|
+| 2026 – now | **Senior Full-Stack Engineer**, Emergence Innovative | Sole engineer of an EV-charging platform: OCPP 1.6J central system, multi-tenant web and Android/iOS apps, payments, Azure, Telegram ops tooling |
+| Jan – Jul 2026 | **Senior Software Engineer (Contract)**, Eastern Decorator | Built Malaysia's LHDN e-Invoice system alone in 4 months, after the in-house team could not ship it in 18. Live for 35 companies |
+| 2013 – 2025 | **Independent engineer and project manager** | 200+ projects: government, fintech, AI/ML, cloud. Took over a stalled government project and delivered it in half the time |
+| 2008 – 2013 | **Hotel systems engineer**, Nfdia Multimedia | Hotel management system, payment terminals, door-card, POS, fibre and WiFi |
+| 2002 – 2008 | **Site Supervisor**, family civil and utilities contractor | Roads, excavation, fibre, water pipes and electrical cable |
 
-**Open to:** Team Lead, Head of IT, Manager and Senior Engineer roles, where the pay matches the level.
+## Systems I have built
 
-## Tech stack
+- **EV charging platform.** A full OCPP 1.6J central system covering sessions, status, meter values, remote configuration and fault diagnosis. It is multi-tenant, so one codebase serves many operators. Payments include reconciliation and monitoring for "paid but not charging" cases.
+- **LHDN e-Invoice.** Malaysia's e-invoicing compliance for 35 companies, with OCR invoice processing, Excel automation, a sales QR scanner and Supabase multi-tenant access.
+- **Government platform.** Spring Boot and PostgreSQL microservices that migrated 500,000+ citizen records with no data loss and cut average service time from 15 days to 2 hours.
+- **AI CCTV analytics.** Python, TensorFlow, YOLO and Kubernetes. It cut false alerts by 85%.
+- **Secure messaging.** Zero-knowledge AES-256 messaging that passed 3 independent security audits, with 25,000+ daily users.
 
-<div align="center">
+## Stack
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,django,nodejs,express,java,spring,go,ts,js&perline=10" alt="backend" /><br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,svelte,tailwind,androidstudio,kotlin,swift,flutter&perline=10" alt="frontend and mobile" /><br>
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,githubactions,linux,nginx,bash&perline=10" alt="cloud" /><br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,supabase,tensorflow&perline=10" alt="data" />
-
-</div>
-
-## What I work on
-
-| Area | Highlights |
+| | |
 |---|---|
-| EV charging | OCPP 1.6J central system, session lifecycle, load balancing, meter data, charger fault diagnosis |
-| Payments | Top-up and charging payments, reconciliation, "paid but not charging" monitoring |
-| Compliance | LHDN e-Invoice, OCR invoice processing, Excel automation |
-| Platforms | Multi-tenant architecture, microservices, legacy migrations |
-| Ops | Azure infrastructure, Telegram alerting and daily health checks |
+| **Backend** | ![Python](https://img.shields.io/badge/-Python-313131?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-313131?logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/-Go-313131?logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-313131?logo=nodedotjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-313131?logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-313131?logo=fastapi&logoColor=white) |
+| **Frontend and mobile** | ![TypeScript](https://img.shields.io/badge/-TypeScript-313131?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-313131?logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-313131?logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/-Svelte-313131?logo=svelte&logoColor=white) ![Android](https://img.shields.io/badge/-Android-313131?logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/-iOS-313131?logo=apple&logoColor=white) |
+| **Cloud and DevOps** | ![Azure](https://img.shields.io/badge/-Azure-313131?logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-313131?logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-313131?logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-313131?logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-313131?logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-313131?logo=linux&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-313131?logo=postgresql&logoColor=white) ![ClickHouse](https://img.shields.io/badge/-ClickHouse-313131?logo=clickhouse&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-313131?logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-313131?logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-313131?logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-313131?logo=supabase&logoColor=white) |
+| **Domain** | OCPP 1.6J, payments and reconciliation, multi-tenancy, e-invoicing, legacy migration |
 
-## Activity
+## Looking for
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vcx100g&theme=tokyonight&hide_border=true" alt="streak" height="170" />
-<img src="https://github-readme-stats.vercel.app/api?username=vcx100g&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" height="170" />
-
-<img src="https://raw.githubusercontent.com/vcx100g/vcx100g/output/github-snake-dark.svg" alt="snake" />
-
-</div>
-
-> Most of my work is in private or client repositories, so public activity is only a small part of it.
-
-## Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-bvc100x%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bvc100x@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
-
-</div>
+Team Lead, Head of IT, Manager or Senior Engineer roles. Pay should match the level.
+Write to [bvc100x@gmail.com](mailto:bvc100x@gmail.com).
