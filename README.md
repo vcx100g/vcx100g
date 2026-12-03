@@ -12,33 +12,46 @@
 
 ## ⚔️ Main skills
 
-```text
-BACKEND
-  Python ........ ██████████  MASTER
-  Node.js ....... █████████░  EXPERT
-  Java/Spring ... ████████░░  EXPERT
-  Go ............ ███████░░░  ADVANCED
-  APIs: REST · WebSocket · GraphQL
+### 👑 Main class: the big three
 
-FRONTEND & MOBILE
-  TypeScript .... █████████░  EXPERT
-  React/Next.js . █████████░  EXPERT
-  SvelteKit ..... ███████░░░  ADVANCED
-  Android · iOS . ████████░░  EXPERT
+| | Skill | Level | Powered by |
+|---|---|---|---|
+| 🟢 | **Node.js** | 🟩🟩🟩🟩🟩 **MASTER** | Express · Fastify · WebSocket servers · REST · real-time APIs · Telegram bots |
+| ☕ | **Java** | 🟧🟧🟧🟧🟧 **MASTER** | Spring Boot · microservices · PostgreSQL · large enterprise and government systems |
+| 🐍 | **Python** | 🟦🟦🟦🟦🟦 **MASTER** | FastAPI · Django · automation · OCR · TensorFlow · YOLO · data pipelines |
 
-CLOUD & DEVOPS
-  Azure ......... █████████░  EXPERT
-  AWS ........... ███████░░░  ADVANCED
-  Docker ........ █████████░  EXPERT
-  Kubernetes .... ███████░░░  ADVANCED
-  Linux · CI/CD . █████████░  EXPERT
+### 🥈 Second class
 
-DATA
-  PostgreSQL .... █████████░  EXPERT
-  Redis · MySQL . ████████░░  EXPERT
-  ClickHouse .... ███████░░░  ADVANCED
-  MongoDB ....... ███████░░░  ADVANCED
-```
+| | Skill | Level | Powered by |
+|---|---|---|---|
+| 🐘 | **PHP** | 🟪🟪🟪🟪⬜ **EXPERT** | WordPress themes and plugins · custom builds · e-commerce · web apps |
+| 🔷 | **TypeScript** | 🟦🟦🟦🟦⬜ **EXPERT** | Typed full-stack code across Node.js and the front end |
+| 🐹 | **Go** | 🟨🟨🟨⬜⬜ **ADVANCED** | Fast services · concurrency · small, quick binaries |
+
+### 🎨 Frontend and mobile
+
+| | Skill | Level | Powered by |
+|---|---|---|---|
+| ⚛️ | **React / Next.js** | 🟦🟦🟦🟦⬜ **EXPERT** | Web apps · dashboards · SSR · PWA |
+| 🔥 | **SvelteKit** | 🟧🟧🟧⬜⬜ **ADVANCED** | Lightweight, quick web apps |
+| 🤖 | **Android** | 🟩🟩🟩🟩⬜ **EXPERT** | Native apps · live sync · multi-role access |
+| 🍎 | **iOS** | 🟩🟩🟩⬜⬜ **ADVANCED** | Native apps · payments · push notifications |
+
+### ☁️ Cloud and DevOps
+
+| | Skill | Level | Powered by |
+|---|---|---|---|
+| 🔵 | **Azure** | 🟦🟦🟦🟦⬜ **EXPERT** | App hosting · environments · secrets · backups · cost control |
+| 🟠 | **AWS** | 🟧🟧🟧⬜⬜ **ADVANCED** | Cloud storage · compute · networking |
+| 🐳 | **Docker / Kubernetes** | 🟦🟦🟦🟦⬜ **EXPERT** | Containers · orchestration · CI/CD · GitHub Actions · Linux |
+
+### 🗄️ Data
+
+| | Skill | Level | Powered by |
+|---|---|---|---|
+| 🐘 | **PostgreSQL** | 🟦🟦🟦🟦⬜ **EXPERT** | Primary database · tuning · migrations |
+| 🔴 | **Redis / MySQL** | 🟥🟥🟥🟥⬜ **EXPERT** | Caching · queues · classic relational work |
+| 🟡 | **ClickHouse / MongoDB** | 🟨🟨🟨⬜⬜ **ADVANCED** | Analytics at scale · document data |
 
 ## ✨ Special moves
 
@@ -56,6 +69,7 @@ DATA
 ## 🎒 Inventory
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
