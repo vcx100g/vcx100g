@@ -1,46 +1,83 @@
-# Ong Jin Yang
+<h1 align="center">🎮 PLAYER ONE: ONG JIN YANG</h1>
 
-**Senior full-stack engineer. 24 years building and running production systems.**
-Backend, web, Android, iOS, payments, cloud and operations, end to end. Based in Selangor, Malaysia.
+<p align="center"><b>CLASS:</b> Full-Stack Engineer &nbsp;·&nbsp; <b>XP:</b> 24 years &nbsp;·&nbsp; <b>BASE:</b> Selangor, Malaysia</p>
 
-[![Email](https://img.shields.io/badge/Email-bvc100x@gmail.com-313131?style=flat&logo=gmail&logoColor=white)](mailto:bvc100x@gmail.com)
-![Open to](https://img.shields.io/badge/Open_to-Team_Lead_·_Head_of_IT_·_Manager_·_Senior_Engineer-313131?style=flat)
+```text
+╔══════════════════════════════════════════════════════╗
+║  HP  ████████████████████  DEPLOYS ON FRIDAY: YES    ║
+║  MP  ████████████████░░░░  COFFEE                    ║
+║  XP  ████████████████████  LEVEL 24                  ║
+╚══════════════════════════════════════════════════════╝
+```
 
-Most of my work is in private and client repositories, so this page describes it instead of showing a commit graph.
+## ⚔️ Main skills
 
-## In numbers
+```text
+BACKEND
+  Python ........ ██████████  MASTER
+  Node.js ....... █████████░  EXPERT
+  Java/Spring ... ████████░░  EXPERT
+  Go ............ ███████░░░  ADVANCED
+  APIs: REST · WebSocket · GraphQL
 
-I have delivered **200+ projects worth RM40M+** over 13 years as an independent engineer. That includes **50+ government systems**, a **RM7M cloud storage platform** and a **RM4M AI CCTV platform**. I ran teams of **5 to 12 developers** on the larger ones. Today I run a live EV-charging network of **100+ chargers** as its only engineer, and its monthly revenue grew **70% in 4 months**.
+FRONTEND & MOBILE
+  TypeScript .... █████████░  EXPERT
+  React/Next.js . █████████░  EXPERT
+  SvelteKit ..... ███████░░░  ADVANCED
+  Android · iOS . ████████░░  EXPERT
 
-## Where I have worked
+CLOUD & DEVOPS
+  Azure ......... █████████░  EXPERT
+  AWS ........... ███████░░░  ADVANCED
+  Docker ........ █████████░  EXPERT
+  Kubernetes .... ███████░░░  ADVANCED
+  Linux · CI/CD . █████████░  EXPERT
 
-| Period | Role | What I did |
-|---|---|---|
-| 2026 – now | **Senior Full-Stack Engineer**, Emergence Innovative | Sole engineer of an EV-charging platform: OCPP 1.6J central system, multi-tenant web and Android/iOS apps, payments, Azure, Telegram ops tooling |
-| Jan – Jul 2026 | **Senior Software Engineer (Contract)**, Eastern Decorator | Built Malaysia's LHDN e-Invoice system alone in 4 months, after the in-house team could not ship it in 18. Live for 35 companies |
-| 2013 – 2025 | **Independent engineer and project manager** | 200+ projects: government, fintech, AI/ML, cloud. Took over a stalled government project and delivered it in half the time |
-| 2008 – 2013 | **Hotel systems engineer**, Nfdia Multimedia | Hotel management system, payment terminals, door-card, POS, fibre and WiFi |
-| 2002 – 2008 | **Site Supervisor**, family civil and utilities contractor | Roads, excavation, fibre, water pipes and electrical cable |
+DATA
+  PostgreSQL .... █████████░  EXPERT
+  Redis · MySQL . ████████░░  EXPERT
+  ClickHouse .... ███████░░░  ADVANCED
+  MongoDB ....... ███████░░░  ADVANCED
+```
 
-## Systems I have built
+## ✨ Special moves
 
-- **EV charging platform.** A full OCPP 1.6J central system covering sessions, status, meter values, remote configuration and fault diagnosis. It is multi-tenant, so one codebase serves many operators. Payments include reconciliation and monitoring for "paid but not charging" cases.
-- **LHDN e-Invoice.** Malaysia's e-invoicing compliance for 35 companies, with OCR invoice processing, Excel automation, a sales QR scanner and Supabase multi-tenant access.
-- **Government platform.** Spring Boot and PostgreSQL microservices that migrated 500,000+ citizen records with no data loss and cut average service time from 15 days to 2 hours.
-- **AI CCTV analytics.** Python, TensorFlow, YOLO and Kubernetes. It cut false alerts by 85%.
-- **Secure messaging.** Zero-knowledge AES-256 messaging that passed 3 independent security audits, with 25,000+ daily users.
-
-## Stack
-
-| | |
+| Move | Power |
 |---|---|
-| **Backend** | ![Python](https://img.shields.io/badge/-Python-313131?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-313131?logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/-Go-313131?logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-313131?logo=nodedotjs&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-313131?logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-313131?logo=fastapi&logoColor=white) |
-| **Frontend and mobile** | ![TypeScript](https://img.shields.io/badge/-TypeScript-313131?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-313131?logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-313131?logo=nextdotjs&logoColor=white) ![Svelte](https://img.shields.io/badge/-Svelte-313131?logo=svelte&logoColor=white) ![Android](https://img.shields.io/badge/-Android-313131?logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/-iOS-313131?logo=apple&logoColor=white) |
-| **Cloud and DevOps** | ![Azure](https://img.shields.io/badge/-Azure-313131?logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-313131?logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-313131?logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-313131?logo=kubernetes&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-313131?logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-313131?logo=linux&logoColor=white) |
-| **Data** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-313131?logo=postgresql&logoColor=white) ![ClickHouse](https://img.shields.io/badge/-ClickHouse-313131?logo=clickhouse&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-313131?logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-313131?logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-313131?logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-313131?logo=supabase&logoColor=white) |
-| **Domain** | OCPP 1.6J, payments and reconciliation, multi-tenancy, e-invoicing, legacy migration |
+| ⚡ **OCPP 1.6J** | EV charger protocol, sessions, meter values, remote config |
+| 💳 **Payments** | Top-up, gateways, reconciliation, fraud-proof checks |
+| 🏢 **Multi-tenancy** | One codebase, many isolated customers |
+| 🧾 **E-invoicing** | LHDN compliance, OCR, Excel automation |
+| 🔄 **Legacy migration** | Old systems into modern ones, no data loss |
+| 🤖 **AI / Computer vision** | TensorFlow, YOLO, CCTV analytics |
+| 🔐 **Security** | Auth, OAuth/SAML SSO, AES-256, zero-knowledge design |
+| 📟 **Ops tooling** | Telegram bots, alerts, daily health checks |
 
-## Looking for
+## 🎒 Inventory
 
-Team Lead, Head of IT, Manager or Senior Engineer roles. Pay should match the level.
-Write to [bvc100x@gmail.com](mailto:bvc100x@gmail.com).
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Svelte](https://img.shields.io/badge/-Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+![Android](https://img.shields.io/badge/-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/-iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/-ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
+![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+## 📜 Current quest
+
+Open to **Team Lead · Head of IT · Manager · Senior Engineer** roles. Pay must match the level.
+
+<p align="center">
+<a href="mailto:bvc100x@gmail.com"><img src="https://img.shields.io/badge/PRESS_START-bvc100x%40gmail.com-ff2e63?style=for-the-badge&logo=gmail&logoColor=white" alt="contact"></a>
+</p>
