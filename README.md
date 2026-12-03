@@ -1,14 +1,19 @@
-<h1 align="center">🎮 PLAYER ONE: ONG JIN YANG</h1>
+<table>
+<tr>
+<td>
 
-<p align="center"><b>CLASS:</b> Full-Stack Engineer &nbsp;·&nbsp; <b>XP:</b> 24 years &nbsp;·&nbsp; <b>BASE:</b> Selangor, Malaysia</p>
+### 🧙 ONG JIN YANG &nbsp; `Lv.24`
+**Full-Stack Engineer** · Selangor, Malaysia
 
-```text
-╔══════════════════════════════════════════════════════╗
-║  HP  ████████████████████  DEPLOYS ON FRIDAY: YES    ║
-║  MP  ████████████████░░░░  COFFEE                    ║
-║  XP  ████████████████████  LEVEL 24                  ║
-╚══════════════════════════════════════════════════════╝
-```
+❤️ `HP` &nbsp;🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥 &nbsp;**100%**
+💧 `MP` &nbsp;🟦🟦🟦🟦🟦🟦🟦🟦⬛⬛ &nbsp;**80%** &nbsp;*(coffee)*
+⭐ `XP` &nbsp;🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 &nbsp;**24 years**
+
+🎯 *Status: deploys on Friday*
+
+</td>
+</tr>
+</table>
 
 ## ⚔️ Main skills
 
